@@ -1,0 +1,9 @@
+====================================================================================
+STANDALONE 50-DIGIT INTERVAL VERIFIER (ZERO NUMPY/SCIPY, ZERO GAP ON (0, 1])
+====================================================================================
+  [PASS] combined_rs_primary   : b < 0.3993 | boxes=316 | S=3.9990, N=3.9991 <= 3.9992 | R1=-2.70e-01, R2_max=-1.77e-08, R3=-4.69e-02 | time=2.39s
+  [PASS] standalone_rs_primary : b < 0.4061 | boxes=276 | S=3.9990, N=3.9991 <= 3.9992 | R1=-8.23e-02, R2_max=-1.68e-08, R3=-4.09e-02 | time=2.38s
+  [PASS] combined_pure1pool    : b < 0.3998 | boxes=267 | S=3.9989, N=3.9990 <= 3.9992 | R1=-2.28e-01, R2_max=-7.04e-08, R3=-5.24e-02 | time=1.77s
+  [PASS] standalone_pure1pool  : b < 0.4062 | boxes=245 | S=3.9991, N=3.9990 <= 3.9992 | R1=-3.49e-02, R2_max=-2.49e-07, R3=-5.42e-02 | time=1.88s
+
+ALL 4 COMPACT 50-DIGIT INTERVAL CERTIFICATES VERIFIED IN 8.42s!

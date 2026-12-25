@@ -1,0 +1,51 @@
+============================================================================
+PART 1: TETRAHEDRAL GEOMETRY, SL_2(Z) CHART, WRONSKIAN, & D_1 CLOSURE
+============================================================================
+  [PASS] Clifford I      preserves V_+ and permutes D_1 as [0, 1, 2, 3]
+  [PASS] Clifford F3     preserves V_+ and permutes D_1 as [1, 0, 3, 2]
+  [PASS] Clifford P*F3   preserves V_+ and permutes D_1 as [2, 0, 1, 3]
+  [PASS] Clifford P^2*F3 preserves V_+ and permutes D_1 as [3, 0, 2, 1]
+  [PASS] Min simple-zero derivatives: |A'(z)| >= 0.2500, |B'(z)| >= 0.9600.
+  [PASS] All 4 simple zeros of A match D_1; all 4 simple zeros of B match the Norrell orbit.
+  [PASS] Exact Wronskian W(A,B) = -4(D^3-(1+sqrt(3))^3 E^3)(D^3-(1-sqrt(3))^3 E^3) verified;
+         exact ramification locus = 6-ray |H_3> orbit over J_crit = {1/4, w/4, w^2/4}.
+
+============================================================================
+PART 2: FULL C^{6561} (N = 8) EXECUTABLE BOOLEAN-MASK LAYER INTERPOLATION
+============================================================================
+  Exact rational Hermite weights (node, order -> weight):
+    t=1, order j=0: 8
+    t=1, order j=1: 4
+    t=1, order j=2: 4
+    t=2, order j=0: -7
+    t=2, order j=1: 2
+  [PASS] Boolean layer identity (C.1) verified for m=4, a=2 (all deg <= 2 monomials).
+  Running full C^6561 Boolean-mask verification at regular rational ray x_* = 1/4:
+    [CHECK] Node t=1, Taylor order j=0 in C^6561: mask-recovered vs exact rel_err = 7.06e-15
+    [CHECK] Node t=1, Taylor order j=1 in C^6561: mask-recovered vs exact rel_err = 1.01e-14
+    [CHECK] Node t=1, Taylor order j=2 in C^6561: mask-recovered vs exact rel_err = 3.51e-14
+    [CHECK] Node t=2, Taylor order j=0 in C^6561: mask-recovered vs exact rel_err = 6.75e-15
+    [CHECK] Node t=2, Taylor order j=1 in C^6561: mask-recovered vs exact rel_err = 6.54e-15
+  [PASS] Regular ray r(1/4)^{\otimes 8} reconstructed in C^6561 from 2368 pure-product D_8 states: rel_err = 7.85e-14
+  Built common pure-product D_8 union list from 9 regular rational rays (2368 distinct D_8 states).
+  [PASS] |H_3> = (1+sqrt(3), 1, 1) [ramified J=1/4]   in C^6561: rel_err = 1.15e-12
+  [PASS] Chart infinity (1, 2, 2)  [2D - E = 0]       in C^6561: rel_err = 6.32e-13
+  [PASS] |0> = (1, 0, 0)           [Stabilizer J=0]   in C^6561: rel_err = 7.46e-12
+  [PASS] |N_std> = (0, 1, 1)       [Norrell J=inf]    in C^6561: rel_err = 2.41e-13
+
+============================================================================
+PART 3: N = 16 (U = 2, M = 8, k = 3, deg W <= 6, m = 5, a = 2) MASK TEST
+============================================================================
+    [CHECK] N=16 Node t=1, Taylor order j=0: mask vs exact rel_err = 6.17e-15
+    [CHECK] N=16 Node t=1, Taylor order j=1: mask vs exact rel_err = 1.04e-14
+    [CHECK] N=16 Node t=1, Taylor order j=2: mask vs exact rel_err = 2.70e-14
+    [CHECK] N=16 Node t=1, Taylor order j=3: mask vs exact rel_err = 6.96e-14
+    [CHECK] N=16 Node t=2, Taylor order j=0: mask vs exact rel_err = 4.36e-15
+    [CHECK] N=16 Node t=2, Taylor order j=1: mask vs exact rel_err = 4.89e-15
+    [CHECK] N=16 Node t=2, Taylor order j=2: mask vs exact rel_err = 5.57e-15
+  [PASS] Regular ray r(1/4)^{\otimes 16} via 26 Boolean masks + exact Hermite: rel_err = 8.84e-12
+  [PASS] |H_3>^{\otimes 16} via 17-ray homogenized Lagrange of mask reconstructions: rel_err = 7.58e-12
+
+============================================================================
+ALL END-TO-END BOOLEAN-MASK INTERPOLATION TESTS PASSED (N=8 FULL C^6561 & N=16)!
+============================================================================

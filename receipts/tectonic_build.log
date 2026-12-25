@@ -1,0 +1,574 @@
+note: "version 2" Tectonic command-line interface activated
+note: Running TeX ...
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: 
+Requested font "[TeXGyreTermesX-Regular.otf]/OT" at 9.99997pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Slanted.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-BoldSlanted.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntx-Regular-tlf-ot1" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msam10" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msam10" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msbm10" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msbm10" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxmia" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxsym" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxsyc" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam10" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam10" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm10" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm10" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:97: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam10" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm10" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono9-regular]:" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono8-regular]:" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono8-regular]:" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:103: Requested font "[lmmonolt10-bold]:" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:103: Requested font "[lmmonolt10-bold]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:110: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntx-Regular-tlf-ot1" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxmi" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsy" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxexx" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntx-Bold-tlf-ot1" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "msam10" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "msbm10" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxmia" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsym" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsyc" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxexa" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:152: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:155: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:155: Requested font "[lmmonolt10-bold]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:161: Requested font "[lmmono10-regular]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:165: Requested font "[lmmono8-regular]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:171: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:180: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:215: Requested font "[lmmono10-italic]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:215: Requested font "[lmmono10-italic]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: 
+Requested font "ntx-Bold-tlf-ot1" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: Requested font "ntx-Bold-tlf-ot1" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: Requested font "ntx-Bold-tlf-ot1" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: 
+Requested font "[lmsans10-regular]:mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: Requested font "[lmsans8-regular]:mapping=tex-text;" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: Requested font "[lmsans8-regular]:mapping=tex-text;" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: 
+Requested font "[lmsans12-regular]:mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: Requested font "[lmsans10-regular]:mapping=tex-text;" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: Requested font "[lmsans8-regular]:mapping=tex-text;" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: 
+Requested font "[lmsans12-regular]:mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: Requested font "[lmsans9-regular]:mapping=tex-text;" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: Requested font "[lmsans8-regular]:mapping=tex-text;" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:627: Underfull \hbox (badness 3168) in paragraph at lines 626--627
+warning: vplus_tetrahedral_stabilizer_rank.bbl:112: Underfull \hbox (badness 2376) in paragraph at lines 106--112
+warning: vplus_tetrahedral_stabilizer_rank.bbl:171: Underfull \hbox (badness 5105) in paragraph at lines 165--171
+note: Running BibTeX on vplus_tetrahedral_stabilizer_rank.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: 
+Requested font "[TeXGyreTermesX-Regular.otf]/OT" at 9.99997pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Slanted.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-BoldItalic.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-BoldSlanted.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:94: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntx-Regular-tlf-ot1" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msam10" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msam10" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msbm10" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "msbm10" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm7" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxmia" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxsym" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: 
+Requested font "ntxsyc" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntx-Regular-tlf-ot1" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmi7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsy7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexx" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam10" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam10" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msam7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm10" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm10" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "msbm7" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxmia" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsym" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxsyc" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "ntxexa" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:96: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:97: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntx-Regular-tlf-ot1" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmi5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmi5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsy5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsy5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexx" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam10" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msam5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msam5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm10" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm7" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm7
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "msbm5" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> msbm5
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxmia" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsym" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxsyc" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "ntxexa" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono9-regular]:" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono8-regular]:" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:98: Requested font "[lmmono8-regular]:" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:102: Requested font "ntx-Bold-tlf-ot1" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:102:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:103: Requested font "[lmmonolt10-bold]:" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:103: Requested font "[lmmonolt10-bold]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:110: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntx-Regular-tlf-ot1" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntx-Regular-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxmi" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxmi
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsy" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsy
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxexx" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxexx
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntx-Bold-tlf-ot1" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "msam10" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> msam10
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "msbm10" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> msbm10
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxmia" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxmia
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsym" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsym
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxsyc" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxsyc
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "ntxexa" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:117:  -> ntxexa
+warning: vplus_tetrahedral_stabilizer_rank.tex:117: Requested font "[TeXGyreTermesX-Italic.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:152: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:155: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:155: Requested font "[lmmonolt10-bold]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:161: Requested font "[lmmono10-regular]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:165: Requested font "[lmmono8-regular]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:171: Requested font "[TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:180: Requested font "[TeXGyreTermesX-Bold.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:215: Requested font "[lmmono10-italic]:" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:215: Requested font "[lmmono10-italic]:" at 7.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: 
+Requested font "ntx-Bold-tlf-ot1" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: Requested font "ntx-Bold-tlf-ot1" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:251: Requested font "ntx-Bold-tlf-ot1" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:251:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:254: Requested font "ntx-Bold-tlf-ot1" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:254:  -> ntx-Bold-tlf-ot1
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: 
+Requested font "[lmsans10-regular]:mapping=tex-text;" at 10.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: Requested font "[lmsans8-regular]:mapping=tex-text;" at 7.3pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:386: Requested font "[lmsans8-regular]:mapping=tex-text;" at 5.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: 
+Requested font "[lmsans12-regular]:mapping=tex-text;" at 14.4pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: Requested font "[lmsans10-regular]:mapping=tex-text;" at 10.5pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:401: Requested font "[lmsans8-regular]:mapping=tex-text;" at 7.9pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: 
+Requested font "[lmsans12-regular]:mapping=tex-text;" at 12.0pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: Requested font "[lmsans9-regular]:mapping=tex-text;" at 8.8pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:488: Requested font "[lmsans8-regular]:mapping=tex-text;" at 6.6pt
+warning: vplus_tetrahedral_stabilizer_rank.tex:627: Underfull \hbox (badness 3168) in paragraph at lines 626--627
+warning: vplus_tetrahedral_stabilizer_rank.bbl:112: Underfull \hbox (badness 2376) in paragraph at lines 106--112
+warning: vplus_tetrahedral_stabilizer_rank.bbl:171: Underfull \hbox (badness 5105) in paragraph at lines 165--171
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `vplus_tetrahedral_stabilizer_rank.out` (8.9609375 KiB)
+note: Writing `vplus_tetrahedral_stabilizer_rank.aux` (22.9130859375 KiB)
+note: Writing `vplus_tetrahedral_stabilizer_rank.log` (46.2548828125 KiB)
+note: Writing `vplus_tetrahedral_stabilizer_rank.bbl` (7.5078125 KiB)
+note: Writing `vplus_tetrahedral_stabilizer_rank.blg` (223 B)
+note: Writing `vplus_tetrahedral_stabilizer_rank.pdf` (366.5791015625 KiB)

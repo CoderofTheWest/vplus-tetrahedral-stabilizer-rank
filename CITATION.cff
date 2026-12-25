@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+type: software
+message: "If you use the Lean 4 formalization, verification scripts, or preprint from this archive, please cite the preferred preprint entry below."
+title: "Tetrahedral Interpolation for Parity-Even Qutrit Stabilizer Rank Below 0.3993, Pure-Product Closure of the Norrell Bound, and a Pair-Code Obstruction — Lean 4 Proofs and Verification Suite"
+version: "1.0.0"
+date-released: "2026-12-25"
+authors:
+  - family-names: "Hunt"
+    given-names: "Chris"
+    affiliation: "Independent researcher"
+license:
+  - MIT
+  - CC-BY-4.0
+doi: "10.5281/zenodo.25641975"
+keywords:
+  - quantum computing
+  - stabilizer rank
+  - product stabilizer rank
+  - qutrit
+  - Hadamard eigenstate H3
+  - Norrell state
+  - tetrahedral cover
+  - Boolean interpolation
+  - MacWilliams identity
+  - Farkas duality
+  - Lean 4
+  - formal verification
+references:
+  - type: generic
+    title: "Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits"
+    authors:
+      - family-names: "Tang"
+        given-names: "Ziao"
+      - family-names: "Zhu"
+        given-names: "Chengkai"
+      - family-names: "Bai"
+        given-names: "Ge"
+      - family-names: "Wang"
+        given-names: "Xin"
+    year: 2026
+    month: 12
+    notes: "arXiv:2612.26983v1 (16 December 2026). Preprint, not peer reviewed."
+  - type: generic
+    title: "An explicit product stabilizer-rank family for the qutrit Norrell state giving gamma_N < 0.401549, formalized in Lean 4"
+    authors:
+      - family-names: "Hunt"
+        given-names: "Chris"
+        affiliation: "Independent researcher"
+    year: 2026
+    month: 12
+    doi: "10.5281/zenodo.24994447"
+    notes: "Preprint, not peer reviewed; concept DOI 10.5281/zenodo.24994446."
+  - type: generic
+    title: "Graph-Seeded Ternary-Code Poisson Recursion and a Single-Stage Optimality Floor for the Qutrit Norrell State"
+    authors:
+      - family-names: "Hunt"
+        given-names: "Chris"
+        affiliation: "Independent researcher"
+    year: 2026
+    month: 12
+    doi: "10.5281/zenodo.25018720"
+    notes: "Preprint, not peer reviewed; concept DOI 10.5281/zenodo.25018719."
+preferred-citation:
+  type: unpublished
+  title: "Tetrahedral Interpolation for Parity-Even Qutrit Stabilizer Rank Below 0.3993, Pure-Product Closure of the Norrell Bound, and a Pair-Code Obstruction"
+  authors:
+    - family-names: "Hunt"
+      given-names: "Chris"
+      affiliation: "Independent researcher"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25641975"
+  notes: "Preprint, not peer reviewed (18 pp.). Produced with AI assistance under a human-directed verification workflow. Dual-licensed: MIT (code and Lean 4 proofs) / CC-BY-4.0 (text, PDF, and figures)."
